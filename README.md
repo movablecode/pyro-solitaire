@@ -2,6 +2,8 @@
 
 **Klondike solitaire inside the editor — a 30-second break that opens as a tab, plays with mouse or keyboard, and never leaves the character grid.**
 
+![solitaire screenshot](docs/screenshot.png)
+
 pyro-solitaire is a lazy-load plugin for [pyro](https://github.com/movablecode/pyro). `solitaire:open` opens a Workarea TUI tab with a complete Klondike game: 52-card deal, draw-1 or draw-3, full undo, drag & drop of whole stacks, double-click to send a card to its foundation. The rules are a pure Lua module (`src/model.lua`) with its own test suite; the tab is only a thin renderer on top.
 
 ## Features
@@ -43,8 +45,6 @@ pyro-solitaire is a lazy-load plugin for [pyro](https://github.com/movablecode/p
 
 The benchmark is the clean flat-card [fangednewt.com/solitaire](https://fangednewt.com/solitaire/). pyro-solitaire draws cards as 7×7 box-drawing frames (`┌─┐│└┘`) with rank and suit in the corners and a big suit in the middle — red suits in red — so it uses the editor's own font, scales with it, and needs no image assets.
 Columns are 8 cells wide (7-wide card + 1 gap); a narrow tab simply clips on the right.
-
-![screenshot placeholder](docs/screenshot.png)
 
 ## Install
 
